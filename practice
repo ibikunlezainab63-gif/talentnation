@@ -1,0 +1,28 @@
+#name = "Zainab"
+#age = 23
+#name_and_age = name + str(23)
+#print(name_and_age)
+
+
+#str = "hello world"
+#print(str[0:7])
+
+#my_str = "hello world"
+#my_str_uppercase = my_str.upper()
+#print(my_str_uppercase)
+
+#my_str = '  hello world  '
+#trimmed_my_str = my_str.strip()
+#print(trimmed_my_str)  
+
+'''my_str = 'hello world'
+
+world_index = my_str.find('lo ')
+print(world_index)  # 6'''
+
+calc_total = lambda price, tax: price * (1 + tax)
+print(calc_total(4.50, 0.08)) 
+
+double_espresso_shots = lambda single_shots: single_shots * 2
+print(double_espresso_shots(2))
+
